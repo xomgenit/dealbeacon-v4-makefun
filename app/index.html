@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBeacon — Black Friday deals checked 28 Nov 2026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="beacon" aria-hidden="true"></span> DealBeacon</div>
+  <p class="tagline">Real Black Friday deals, checked by hand on 28 Nov 2026. Biggest savings first.</p>
+  <div class="stats" id="stats"></div>
+</header>
+<section class="controls" aria-label="Search and filters">
+  <label class="searchbox">Search <input id="q" type="search" placeholder="e.g. AirPods, OLED, KitchenAid"></label>
+  <label>Category <select id="cat"></select></label>
+  <label>Store <select id="store"></select></label>
+  <label>Discount <select id="disc">
+    <option value="0">Any discount</option>
+    <option value="25">25% off or more</option>
+    <option value="40">40% off or more</option>
+    <option value="50">50% off or more</option>
+  </select></label>
+  <label>Verdict <select id="verd">
+    <option value="">All verdicts</option>
+    <option value="RECORD LOW">Record low only</option>
+    <option value="STRONG PRICE">Strong price</option>
+    <option value="ROUTINE SALE">Routine sale</option>
+  </select></label>
+  <label>Sort <select id="sort">
+    <option value="save">Biggest saving ($)</option>
+    <option value="pct">Biggest discount (%)</option>
+    <option value="low">Lowest price</option>
+    <option value="high">Highest price</option>
+  </select></label>
+</section>
+<p class="showing" id="showing"></p>
+<main class="grid" id="grid"></main>
+<div class="overlay" id="overlay" hidden>
+  <article class="detail" id="detail" role="dialog" aria-modal="true"></article>
+</div>
+<footer class="foot">
+  <p>Every price was read on 28 November 2026 from a deals source that names the store; each card says where. Prices move fast — confirm at checkout. Verdicts: <strong>Record low</strong> = lowest price the source reports. <strong>Strong price</strong> = deep cut vs the usual price. <strong>Routine sale</strong> = small or everyday discount, flagged honestly so you can skip it.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
